@@ -23,7 +23,7 @@ public class MainController {
     private final DarekService darekService = new DarekService();
     private final StatistikyService statistikyService = new StatistikyService();
     private final DarekDetailFormatter detailFormatter = new DarekDetailFormatter();
-    private final DialogService dialogService = new DialogService();
+    private final TextService dialogService = new TextService();
 
     @FXML
     public void initialize() {

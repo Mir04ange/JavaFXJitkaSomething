@@ -3,15 +3,6 @@
   <component name="CopilotDiffPersistence">
     <option name="pendingDiffs">
       <map>
-        <entry key="$PROJECT_DIR$/src/main/java/com/example/demo2/DarekDetailFormatter.java">
-          <value>
-            <PendingDiffInfo>
-              <option name="filePath" value="$PROJECT_DIR$/src/main/java/com/example/demo2/DarekDetailFormatter.java" />
-              <option name="newFile" value="true" />
-              <option name="updatedContent" value="package com.example.demo2;&#10;&#10;public class DarekDetailFormatter {&#10;&#10;    public String naFormatovani(Darek darek) {&#10;        if (darek == null) {&#10;            return &quot;Vyber dárek ze seznamu.&quot;;&#10;        }&#10;&#10;        return &quot;Název: &quot; + darek.getNazev()&#10;                + &quot;\nPopis: &quot; + darek.getPopis()&#10;                + &quot;\nHodnocení: &quot; + darek.getHodnoceni() + &quot;/5&quot;&#10;                + &quot;\nNechtěný: &quot; + (darek.isNechteny() ? &quot;Ano&quot; : &quot;Ne&quot;);&#10;    }&#10;}&#10;" />
-            </PendingDiffInfo>
-          </value>
-        </entry>
         <entry key="$PROJECT_DIR$/src/main/java/com/example/demo2/DarekService.java">
           <value>
             <PendingDiffInfo>
