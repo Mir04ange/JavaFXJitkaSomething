@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane xmlns="http://javafx.com/javafx/21"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="com.example.demo2.MainController">
+    <top>
+        <HBox spacing="25">
+            <padding>
+                <Insets top="15" right="15" bottom="15" left="15"/>
+            </padding>
+            <Label fx:id="celkem"/>
+            <Label fx:id="prumer"/>
+            <Label fx:id="nejhorsi"/>
+        </HBox>
+    </top>
+
+    <center>
+        <HBox spacing="10">
+            <VBox spacing="10">
+                <padding>
+                    <Insets top="15" right="15" bottom="15" left="15"/>
+                </padding>
+                <Label text="Seznam dárků"/>
+                <ListView fx:id="seznam" prefHeight="250"/>
+                <Button text="Nejhorší dárek" onAction="#najdiNejhorsi"/>
+            </VBox>
+
+            <VBox spacing="10">
+                <padding>
+                    <Insets top="15" right="15" bottom="15" left="15"/>
+                </padding>
+                <Label text="Detail dárku"/>
+                <Label fx:id="detail" wrapText="true" text="Vyber dárek ze seznamu."/>
+                <Separator/>
+
+                <Label text="Přidat dárek"/>
+                <Label text="Název"/>
+                <TextField fx:id="nazev" promptText="Název"/>
+                <Label text="Popis"/>
+                <TextArea fx:id="popis" promptText="Popis" prefRowCount="3"/>
+                <Label text="Hodnocení 1–5"/>
+                <ComboBox fx:id="hodnoceni"/>
+                <CheckBox fx:id="nechteny" text="Nechtěný dárek"/>
+                <Button text="Přidat dárek" onAction="#pridejDarek"/>
+            </VBox>
+        </HBox>
+    </center>
+</BorderPane>
