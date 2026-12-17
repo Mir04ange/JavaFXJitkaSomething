@@ -3,15 +3,17 @@ package com.example.demo2;
 import javafx.collections.FXCollections;
 import javafx.collections.ObservableList;
 
+import java.util.List;
+
 public class DarekService {
 
     private final ObservableList<Darek> darky = FXCollections.observableArrayList();
 
     public DarekService() {
         darky.addAll(
-                new Darek("Ponožky", "Nechtěný dárek.", 1, true),
-                new Darek("Hrnek", "Hrnek s nepovedeným obrázkem.", 2, true),
-                new Darek("Dárková sada", "Sada věcí, které už mám.", 3, false)
+                new Darek("Ponozzky", "Nechteny darek.", 4, true),
+                new Darek("Hrneek", "Hrnek s neppovedenym obrazkem.", 2, true),
+                new Darek("Darkova sada", "Sada veci, ktere uz mam.", 1, false)
         );
     }
 
@@ -23,10 +25,11 @@ public class DarekService {
         darky.add(darek);
     }
 
+    public void nahrad(List<Darek> nacteneDarky) {
+        darky.setAll(nacteneDarky);
+    }
+
     public Darek najdiNejhorsi() {
-        return darky.stream()
-                .min(java.util.Comparator.comparingInt(Darek::getHodnoceni))
-                .orElse(null);
+        return darky.stream().max(java.util.Comparator.comparingInt(Darek::getHodnoceni)).orElse(null);
     }
 }
-

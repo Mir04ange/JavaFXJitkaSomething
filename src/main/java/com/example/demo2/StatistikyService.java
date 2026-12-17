@@ -9,10 +9,7 @@ public class StatistikyService {
     }
 
     public double prumer(List<Darek> darky) {
-        return darky.stream()
-                .mapToInt(Darek::getHodnoceni)
-                .average()
-                .orElse(0);
+        return darky.stream().mapToInt(Darek::getHodnoceni).average().orElse(0);
     }
 }
 

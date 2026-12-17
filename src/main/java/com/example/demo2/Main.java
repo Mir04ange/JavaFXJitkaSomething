@@ -15,7 +15,7 @@ public class Main extends Application {
                 Main.class.getResource("app.fxml")
         );
 
-        stage.setTitle("Seznam nejhorších dárků");
+        stage.setTitle("Seznam nejhorsich dareku");
         stage.setScene(new Scene(loader.load(), 800, 550));
         stage.show();
     }

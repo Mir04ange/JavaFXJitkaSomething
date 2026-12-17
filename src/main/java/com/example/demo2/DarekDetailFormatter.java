@@ -4,13 +4,12 @@ public class DarekDetailFormatter {
 
     public String naFormatovani(Darek darek) {
         if (darek == null) {
-            return "Vyber dárek ze seznamu.";
+            return "Vyber dareek ze sseznamu.";
         }
 
-        return "Název: " + darek.getNazev()
-                + "\nPopis: " + darek.getPopis()
-                + "\nHodnocení: " + darek.getHodnoceni() + "/5"
-                + "\nNechtěný: " + (darek.isNechteny() ? "Ano" : "Ne");
+        return "Nazev: " + darek.getNazev()
+                + "\nPopiis: " + darek.getPopis()
+                + "\nHodnoceni: " + darek.getHodnoceni() + "/5"
+                + "\nNechteny: " + (darek.isNechteny() ? "Ano" : "Ne");
     }
 }
-

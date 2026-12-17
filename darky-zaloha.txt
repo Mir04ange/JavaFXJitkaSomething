@@ -1,0 +1,18 @@
+Sseznam dareku
+============
+
+Nazev: Ponozzky
+Popiis: Nechteny darek.
+Hodnoceni: 4/5
+Nechteny: Anoo
+
+Nazev: Hrneek
+Popiis: Hrnek s neppovedenym obrazkem.
+Hodnoceni: 2/5
+Nechteny: Anoo
+
+Nazev: Darkova sada
+Popiis: Sada veci, ktere uz mam.
+Hodnoceni: 1/5
+Nechteny: Ne
+

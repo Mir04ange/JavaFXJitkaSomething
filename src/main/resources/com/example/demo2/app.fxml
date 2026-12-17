@@ -1,20 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
-<?import javafx.geometry.Insets?>
+<?import javafx.geometry.*?>
 <?import javafx.scene.control.*?>
 <?import javafx.scene.layout.*?>
 
-<BorderPane xmlns="http://javafx.com/javafx/21"
-            xmlns:fx="http://javafx.com/fxml/1"
-            fx:controller="com.example.demo2.MainController">
+<BorderPane xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.demo2.MainController">
     <top>
-        <HBox spacing="25">
+        <HBox prefHeight="21.0" prefWidth="555.0" spacing="25">
             <padding>
-                <Insets top="15" right="15" bottom="15" left="15"/>
+                <Insets bottom="15" left="15" right="15" top="15" />
             </padding>
-            <Label fx:id="celkem"/>
-            <Label fx:id="prumer"/>
-            <Label fx:id="nejhorsi"/>
+            <Label fx:id="celkem" />
+            <Label fx:id="prumer" />
+            <Label fx:id="nejhorsi" />
         </HBox>
     </top>
 
@@ -22,30 +20,32 @@
         <HBox spacing="10">
             <VBox spacing="10">
                 <padding>
-                    <Insets top="15" right="15" bottom="15" left="15"/>
+                    <Insets bottom="15" left="15" right="15" top="15" />
                 </padding>
-                <Label text="Seznam dárků"/>
-                <ListView fx:id="seznam" prefHeight="250"/>
-                <Button text="Nejhorší dárek" onAction="#najdiNejhorsi"/>
+                <Label text="Sseznam darku" />
+                <ListView fx:id="seznam" prefHeight="250" />
+                <Button onAction="#najdiNejhorsi" text="Nejhorssi darek" />
+                <Button onAction="#ulozDarky" text="Ulozit do .txt" textFill="#ff1414" />
+                <Button onAction="#nactiDarky" text="Nacist z .txt" />
             </VBox>
 
-            <VBox spacing="10">
+            <VBox prefHeight="412.0" prefWidth="267.0" spacing="10">
                 <padding>
-                    <Insets top="15" right="15" bottom="15" left="15"/>
+                    <Insets bottom="15" left="15" right="15" top="15" />
                 </padding>
-                <Label text="Detail dárku"/>
-                <Label fx:id="detail" wrapText="true" text="Vyber dárek ze seznamu."/>
-                <Separator/>
+                <Label text="Detail ddarku" />
+                <Label fx:id="detail" text="Vyber dareek ze sseznamu." wrapText="true" />
+                <Separator />
 
-                <Label text="Přidat dárek"/>
-                <Label text="Název"/>
-                <TextField fx:id="nazev" promptText="Název"/>
-                <Label text="Popis"/>
-                <TextArea fx:id="popis" promptText="Popis" prefRowCount="3"/>
-                <Label text="Hodnocení 1–5"/>
-                <ComboBox fx:id="hodnoceni"/>
-                <CheckBox fx:id="nechteny" text="Nechtěný dárek"/>
-                <Button text="Přidat dárek" onAction="#pridejDarek"/>
+                <Label text="Pridat dareek" />
+                <Label text="Nazev" />
+                <TextField fx:id="nazev" promptText="Nazev" />
+                <Label text="Popiis" />
+                <TextArea fx:id="popis" prefRowCount="3" promptText="Popiis" />
+                <Label text="Hodnoceni 1–5" />
+                <ComboBox fx:id="hodnoceni" />
+                <CheckBox fx:id="nechteny" text="Vrátitelny" />
+                <Button onAction="#pridejDarek" text="Pridat darek" />
             </VBox>
         </HBox>
     </center>
