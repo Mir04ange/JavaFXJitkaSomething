@@ -2,7 +2,6 @@ package com.example.demo2;
 
 
 
-package cz.darky;
 
 public class Darek {
     private final String nazev;
@@ -16,6 +15,8 @@ public class Darek {
         this.hodnoceni = hodnoceni;
         this.nechteny = nechteny;
     }
+
+
 
     public String getNazev() {
         return nazev;
